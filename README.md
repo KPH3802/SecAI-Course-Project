@@ -2,7 +2,7 @@
 
 Study materials and practice exams for CompTIA SecAI+ (CY0-001).
 
-Created by Kevin Heaney — CompTIA Security+ certified, enterprise firewall engineer, WashU Data Science certificate, SecAI+ certified.
+Created by Kevin Heaney — CompTIA Security+ certified, former enterprise firewall engineer, WashU Data Science certificate, SecAI+ certified.
 
 Site: https://secaiplus.com
 
